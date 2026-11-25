@@ -1,5 +1,5 @@
 <html><head></head><body><h1>Embrith · 余烬</h1>
-<p><strong>简体中文</strong> | <a href="https://claude.ai/chat/Home-EN.md">English</a></p>
+<p><strong>简体中文</strong> | <a href="https://github.com/yunshuangxiao/embrith/wiki/Home-EN">English</a></p>
 <blockquote>
 <p>星火未灭, 余烬重生. 项目名来源: Embers and Rebirth.</p>
 </blockquote>
@@ -33,7 +33,7 @@
 <li>命令行: <code>embrith.sh start|stop|restart|status|log|report [minutes]|shell [cmd]|install &lt;apk&gt;|launch &lt;package&gt;</code> 等</li>
 </ul></body></html># Embrith · 余烬
 
-**简体中文** | [[English](https://claude.ai/chat/Home-EN.md)](Home-EN.md)
+**简体中文** | [[English](https://github.com/yunshuangxiao/embrith/wiki/Home-EN)](https://github.com/yunshuangxiao/embrith/wiki/Home-EN)
 
 > 星火未灭, 余烬重生. 项目名来源: Embers and Rebirth.
 
@@ -62,10 +62,10 @@ Embrith 在越狱的 Kindle 上运行自编译的 Android 7.1.2 容器, 把墨�
 
 ## 使用指南
 
-- [[网络](https://claude.ai/chat/Network.md)](Network.md): Wi-Fi, 蓝牙, DNS, SSH / SFTP, MTP
-- [[主页, 设置与自定义](https://claude.ai/chat/Home-and-Customization.md)](Home-and-Customization.md): 底部栏, 桌面组件槽位, 壁纸与锁屏, 设置页结构
-- [[书库](https://claude.ai/chat/Library.md)](Library.md): 添加书籍文件夹, 浏览, 排序分组, 书籍属性
-- [[阅读统计](https://claude.ai/chat/Reading-Stats.md)](Reading-Stats.md): 概览, 打卡, 统计, 目标设置
+- [[网络](https://github.com/yunshuangxiao/embrith/wiki/Network)](https://github.com/yunshuangxiao/embrith/wiki/Network): Wi-Fi, 蓝牙, DNS, SSH / SFTP, MTP
+- [[主页, 设置与自定义](https://github.com/yunshuangxiao/embrith/wiki/Home-and-Customization)](https://github.com/yunshuangxiao/embrith/wiki/Home-and-Customization): 底部栏, 桌面组件槽位, 壁纸与锁屏, 设置页结构
+- [[书库](https://github.com/yunshuangxiao/embrith/wiki/Library)](https://github.com/yunshuangxiao/embrith/wiki/Library): 添加书籍文件夹, 浏览, 排序分组, 书籍属性
+- [[阅读统计](https://github.com/yunshuangxiao/embrith/wiki/Reading-Stats)](https://github.com/yunshuangxiao/embrith/wiki/Reading-Stats): 概览, 打卡, 统计, 目标设置
 
 ## 安装
 

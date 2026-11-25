@@ -1,4 +1,4 @@
-**简体中文** | [[English](https://github.com/yunshuangxiao/embrith/wiki/Home-EN)](https://github.com/yunshuangxiao/embrith/wiki/Home-EN)
+**简体中文** | [[English](https://github.com/yunshuangxiao/embrith/wiki/Home-EN)]
 
 > 星火未灭, 余烬重生. 项目名来源: Embers and Rebirth.
 
@@ -27,10 +27,10 @@ Embrith 在越狱的 Kindle 上运行自编译的 Android 7.1.2 容器, 把墨�
 
 ## 使用指南
 
-- [[网络](https://github.com/yunshuangxiao/embrith/wiki/Network)](https://github.com/yunshuangxiao/embrith/wiki/Network): Wi-Fi, 蓝牙, DNS, SSH / SFTP, MTP
-- [[主页, 设置与自定义](https://github.com/yunshuangxiao/embrith/wiki/Home-and-Customization)](https://github.com/yunshuangxiao/embrith/wiki/Home-and-Customization): 底部栏, 桌面组件槽位, 壁纸与锁屏, 设置页结构
-- [[书库](https://github.com/yunshuangxiao/embrith/wiki/Library)](https://github.com/yunshuangxiao/embrith/wiki/Library): 添加书籍文件夹, 浏览, 排序分组, 书籍属性
-- [[阅读统计](https://github.com/yunshuangxiao/embrith/wiki/Reading-Stats)](https://github.com/yunshuangxiao/embrith/wiki/Reading-Stats): 概览, 打卡, 统计, 目标设置
+- [[网络](https://github.com/yunshuangxiao/embrith/wiki/Network)]: Wi-Fi, 蓝牙, DNS, SSH / SFTP, MTP
+- [[主页, 设置与自定义](https://github.com/yunshuangxiao/embrith/wiki/Home-and-Customization)]: 底部栏, 桌面组件槽位, 壁纸与锁屏, 设置页结构
+- [[书库](https://github.com/yunshuangxiao/embrith/wiki/Library)]: 添加书籍文件夹, 浏览, 排序分组, 书籍属性
+- [[阅读统计](https://github.com/yunshuangxiao/embrith/wiki/Reading-Stats)]: 概览, 打卡, 统计, 目标设置
 
 ## 安装
 
@@ -52,6 +52,6 @@ Embrith 在越狱的 Kindle 上运行自编译的 Android 7.1.2 容器, 把墨�
 
 ## 更多
 
-- 源码与问题反馈: https://github.com/yunshuangxiao/embrith
+- 源码与问题反馈: [issue](https://github.com/yunshuangxiao/embrith)
 - 许可证: GPL-3.0-or-later
 - 命令行: `embrith.sh start|stop|restart|status|log|report [minutes]|shell [cmd]|install <apk>|launch <package>` 等

@@ -8,7 +8,7 @@ Embrith runs a self-built Android 7.1.2 container on a jailbroken Kindle, turnin
 
 This wiki is based on main 4.3.0.
 
-## Supported device
+## Tested device
 
 - Kindle Paperwhite 6 (MT8512, 32-bit armv7l, about 980 MB RAM, 1272x1696 grayscale E Ink), **jailbreak required**
 - Firmware 5.20.1

@@ -1,4 +1,5 @@
 <html><head></head><body><h1>书库</h1>
+<p><strong>简体中文</strong> | <a href="https://github.com/yunshuangxiao/embrith/wiki/Library-EN">English</a></p>
 <p>书库是底部栏里的独立页面, 带自己的阅读器. 在书库页内左右滑动可在 "最近" 和 "书库" 之间切换.</p>
 <p><a href="https://raw.githubusercontent.com/yunshuangxiao/embrith/main/gh-pages/refs/shots/cn/library_folders.png">书库</a></p>
 <h2>支持的格式</h2>
@@ -67,9 +68,11 @@
 <li>书库读取依赖 Kindle 存储, MTP 连接期间读不到数据.</li>
 </ul></body></html># 书库
 
-书库是底部栏里的独立页面, 带自己的阅读器. 在书库页内左右滑动可在 "最近" 和 "书库" 之间切换.
+**简体中文** | [[English](https://github.com/yunshuangxiao/embrith/wiki/Library-EN)]
 
-![[书库](https://raw.githubusercontent.com/yunshuangxiao/embrith/main/gh-pages/refs/shots/cn/library_folders.png)](https://raw.githubusercontent.com/yunshuangxiao/embrith/main/gh-pages/refs/shots/cn/library_folders.png)
+[书库](https://raw.githubusercontent.com/yunshuangxiao/embrith/main/gh-pages/refs/shots/cn/library_folders.png)是底部栏里的独立页面, 带自己的阅读器. 在书库页内左右滑动可在 "最近" 和 "书库" 之间切换.
+
+![书库](https://raw.githubusercontent.com/yunshuangxiao/embrith/main/gh-pages/refs/shots/cn/library_folders.png)
 
 ## 支持的格式
 
@@ -99,7 +102,7 @@
 - 点书打开. 设置 > 书库 > 打开前询问 打开后, 点书会先弹框确认, 防止误触.
 - 顶栏: 左侧 logo, 右侧刷新, 显示模式切换, 设置.
 
-![[书库设置](https://raw.githubusercontent.com/yunshuangxiao/embrith/main/gh-pages/refs/shots/cn/settings_library.png)](https://raw.githubusercontent.com/yunshuangxiao/embrith/main/gh-pages/refs/shots/cn/settings_library.png)
+![[书库设置](https://raw.githubusercontent.com/yunshuangxiao/embrith/main/gh-pages/refs/shots/cn/settings_library.png)]
 
 ## 排序与分组
 

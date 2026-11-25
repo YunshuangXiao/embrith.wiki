@@ -2,7 +2,7 @@
 
 **简体中文** | [English](https://github.com/yunshuangxiao/embrith/wiki/Library-EN)
 
-书库是底部栏里的独立页面, 带自己的阅读器. 在书库页内左右滑动可在 "最近" 和 "书库" 之间切换.
+书库是底部栏里的独立页面, 带自己的阅读器. 在书库页可在 "最近" 和 "书库" 之间切换.
 
 ![书库](https://raw.githubusercontent.com/yunshuangxiao/embrith/main/gh-pages/refs/shots/cn/library_folders.png)
 
@@ -70,7 +70,7 @@
 
 - 清空最近记录: 只清空列表, 阅读位置和书签不受影响.
 - 清除封面缓存: 下次显示网格时重新生成.
-- 页面悬浮工具的位置可在 设置 > 个性化 > 悬浮按钮位置 拖动调整.
+- 页面悬浮工具的位置可长按"..."拖动调整.
 
 ## 限制
 

@@ -2,7 +2,7 @@
 
 [简体中文](https://github.com/yunshuangxiao/embrith/wiki/Library) | **English**
 
-The library is a separate page in the bottom bar with its own reader. Inside the library, swipe left or right to switch between "Recent" and "Library".
+The library is a separate page in the bottom bar with its own reader. Inside the library, switch between "Recent" and "Library".
 
 ![Library](https://raw.githubusercontent.com/yunshuangxiao/embrith/main/gh-pages/refs/shots/en/library_folders.png)
 
@@ -70,7 +70,7 @@ Long-press a book or folder to see details and "Edit properties": tags (comma se
 
 - Clear recent list: clears only the list; reading position and bookmarks are untouched.
 - Clear cover cache: covers are regenerated the next time the grid is shown.
-- The position of floating tools can be dragged in Settings > Personalization > Floating button position.
+- The position of floating tools can be dragged by pressing and holding the ‘...’ icon.
 
 ## Limits
 

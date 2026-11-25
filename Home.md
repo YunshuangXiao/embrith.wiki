@@ -2,13 +2,15 @@
 
 **简体中文** | [English](https://github.com/yunshuangxiao/embrith/wiki/Home-EN)
 
-> 星火未灭, 余烬重生. 项目名来源: Embers and Rebirth.
+> 项目名来源:
+> Embers and Rebirth.
+> 星火未灭, 余烬重生. 
 
 Embrith 在越狱的 Kindle 上运行自编译的 Android 7.1.2 容器, 把墨水屏变成可以装 apk, 也能好好读书的安卓设备.
 
 本 wiki 基于 main 4.3.0.
 
-## 适用设备
+## 实验设备
 
 - Kindle Paperwhite 6 (MT8512, 32 位 armv7l, 约 980 MB 内存, 1272x1696 灰度墨水屏), **需已越狱**
 - 固件 5.20.1
